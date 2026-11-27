@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+
+<body>
+
+
+
+
+    <table style="width: 100%; border-collapse: collapse; min-width: 25px">
+        <colgroup>
+            <col style="min-width: 25px">
+        </colgroup>
+        <tbody>
+            <tr>
+                <td style="font-size: 20px; font-weight: bold; padding: 5px 0;" colspan="1" rowspan="1">
+                    Bright Electronic's
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <table style="width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 12px; min-width: 75px">
+        <colgroup>
+            <col style="min-width: 25px">
+            <col style="min-width: 25px">
+            <col style="min-width: 25px">
+        </colgroup>
+        <tbody>
+            <tr>
+                <td style="width: 33%; border: 1px solid #000; padding: 5px;" colspan="1" rowspan="1">
+                    PO No.: <strong>$NUMBER</strong>
+                </td>
+                <td style="width: 34%; border: 1px solid #000; padding: 5px;" colspan="1" rowspan="1">
+                    Purchase Req. No.: <strong>$PURCHAS_REQ_NUMBER</strong>
+                </td>
+                <td style="width: 33%; border: 1px solid #000; padding: 5px;" colspan="1" rowspan="1">
+                    Date: <strong>$DOCUMENT_DATE</strong>
+                </td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid #000; padding: 5px;" colspan="2" rowspan="1">
+                    <strong>Vendor Name:</strong> $ACCOUNT_NAME<br>
+                    <strong>Vendor Code:</strong> $VENDOR_CODE<br>
+                    $ACCOUNT_ADDRESS<br>
+                    Contact: $ACCOUNT_PHONE<br>
+                    GSTIN: $ACCOUNT_GSTIN
+                </td>
+                <td style="border: 1px solid #000; padding: 5px;" colspan="1" rowspan="1">
+                    <strong>Place of Supply:</strong> $PLACE_OF_SUPPLY<br>
+                    <strong>State:</strong> $ACCOUNT_STATE
+                </td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid #000; padding: 5px;" colspan="3" rowspan="1">
+                    <strong>Branch Name:</strong> $BRANCH_NAME [$BRANCH_CODE]
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <table class="no-border signature-block" style="width: 100%; margin-top: 50px; border-collapse: collapse;">
+        <tbody>
+            <tr>
+                <td style="border: 0; padding: 5px; text-align: right;" colspan="3" rowspan="1">
+                    <div><strong>----------------</strong></div>
+                    <br>
+                    <div><strong>(Authorised)</strong></div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+
+</body>
+
+</html>
