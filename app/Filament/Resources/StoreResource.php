@@ -18,10 +18,9 @@ use pxlrbt\FilamentExcel\Actions\Tables\ExportBulkAction;
 class StoreResource extends BaseResource
 {
     protected static ?string $model = Store::class;
-
     protected static ?string $navigationIcon = 'heroicon-o-home';
-    protected static ?string $navigationGroup = 'Branches';
-    protected static ?string $label = 'Branch';
+    protected static ?string $navigationGroup = 'Class';
+    protected static ?string $label = 'Class';
     protected static ?int $navigationSort = 5;
 
     protected static function permission(string $action): string
